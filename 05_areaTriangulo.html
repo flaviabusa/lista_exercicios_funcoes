@@ -1,3 +1,4 @@
+<meta charset="UTP-8">
 <script>
     /*
     PROBLEMA: ÁREA DO TRIÂNGULO
@@ -6,11 +7,15 @@
     */
 
     //ENTRADA
-
+    const base = Number(prompt(`Informe a base do triângulo:`));
+    const altura = Number(prompt(`Informe a altura do triângulo:`));
 
     //PROCESSAMENTO
+    function areaDoTriangulo(b, h){
+        let area = (b * h) / 2;
+        alert(`A área de seu triângulo é ${area}`);
+    }
 
-
-    //SAÍDA
+    areaDoTriangulo(base, altura);
 
 </script>

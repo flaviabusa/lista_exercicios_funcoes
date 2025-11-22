@@ -5,11 +5,18 @@
     */
 
     //ENTRADA
-
+    const numero = Number(prompt(`Informe um número:`));
 
     //PROCESSAMENTO
+    function parOuImpar(num){
+        if(num % 2 == 0){
+            alert(`O número ${numero} é par!`);
+        }
+        else{
+            alert(`O número ${numero} é ímpar!`);
+        }
+    }
 
-
-    //SAÍDA
+    parOuImpar(numero);
 
 </script>

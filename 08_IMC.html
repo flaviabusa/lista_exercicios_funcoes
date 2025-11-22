@@ -1,3 +1,4 @@
+<meta charset="UTP-8">
 <script>
     /*
     PROBLEMA: CÁLCULO DO IMC
@@ -6,11 +7,16 @@
     */
 
     //ENTRADA
-
+    const peso = Number(prompt(`Informe seu peso: (Kg)`));
+    const altura = Number(prompt(`Informe sua altura: (cm)`));
 
     //PROCESSAMENTO
+    function calcularImc (p, a){
+        let alturaEmMetros = a / 100;
+        let imc = p / (alturaEmMetros ** 2);
+        alert(`Seu IMC é ${imc.toFixed(2)}`);
+    }
 
-
-    //SAÍDA
+    calcularImc(peso, altura);
 
 </script>

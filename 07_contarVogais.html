@@ -7,11 +7,23 @@
     */
 
     //ENTRADA
-
+    let palavra = prompt(`Informe uma palavra:`).toLowerCase().trim();
 
     //PROCESSAMENTO
+    function quantVogaisDaPalavra(p) {
+        let contador = 0;
+        const vogais = ["a","e","i","o","u"];
 
+        for (let caractere of p) {
+            if (vogais.includes(caractere)) {
+                contador++;
+            }
+        }
+
+        alert(`A palavra "${p}" possui ${contador} vogais.`);
+    }
 
     //SAÍDA
+    quantVogaisDaPalavra(palavra);
 
 </script>
